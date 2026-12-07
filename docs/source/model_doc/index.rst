@@ -435,14 +435,14 @@ Upcoming changes
      - Summary
      - Required actions
 
-   * - 2026 - December
-     - Release of Ensemble predictions
+   * - 2027 - January
+     - * Release of Ensemble predictions
+       * Distribution of sdepth files (raw ROMS output)
      - * None
        * The new products are distributed in separate files
 
    * - 2027 - February
      - * Improved river temperature
-       * New source of driver data at boundary in North Sea
      - None
 
 
